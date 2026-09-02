@@ -1,4 +1,3 @@
-OWNERDOMAIN=https://bongass388.github.io
 google.com, pub-4275485200438587, DIRECT, f08c47fec0942fa0
 unityads.unity3d.com, 3190263, DIRECT, 4b1f54ff8d336d21
 unityads.unity3d.com, 18967042236906, DIRECT, 4b1f54ff8d336d21
