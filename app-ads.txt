@@ -69,8 +69,9 @@ facebook.com, 1353293322958535, DIRECT, c3e20eee3f780d68
 
 # ============================================================================
 # PANGLE
-# Records: 42
+# Records: 43
 # ============================================================================
+pangleglobal.com, 5030435, DIRECT
 opera.com, pub13738037153024, RESELLER, 55a0c5fd61378de3
 rubiconproject.com, 17608, RESELLER, 0bfd66d529a55807
 rubiconproject.com, 28299, RESELLER, 0bfd66d529a55807
