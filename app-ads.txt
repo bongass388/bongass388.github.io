@@ -3,8 +3,8 @@
 # Publisher Authorized Digital Sellers
 # Updated: 2026-09-03
 # Source: seller lists supplied by the publisher for each configured network.
-# Website: https://maccollier.github.io
-# File URL: https://maccollier.github.io/app-ads.txt
+# Website: https://bongass388.github.io
+# File URL: https://bongass388.github.io/app-ads.txt
 #
 # OWNERDOMAIN is declared once and applies to this file.
 # DIRECT: direct relationship with the advertising system.
@@ -12,7 +12,7 @@
 # Keep each network section synchronized with the latest list from that network.
 # ============================================================================
 
-OWNERDOMAIN=maccollier.github.io
+OWNERDOMAIN=bongass388.github.io
 
 # ============================================================================
 # ADMOB
